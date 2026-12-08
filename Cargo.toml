@@ -1,0 +1,49 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/trainer-core",
+    "crates/ce-backend",
+    "crates/ce-typed-probe",
+    "crates/trainer-app",
+    "crates/helper-target",
+    "crates/speedhack-agent",
+]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.96"
+license = "UNLICENSED"
+
+[workspace.dependencies]
+anyhow = "=1.0.104"
+eframe = "=0.36.1"
+iced-x86 = { version = "=1.22.0", default-features = false, features = ["std", "decoder", "block_encoder", "op_code_info", "instr_info"] }
+serde = { version = "=1.0.229", features = ["derive"] }
+serde_json = "=1.0.151"
+thiserror = "=2.0.20"
+tracing = "=0.1.44"
+tracing-subscriber = "=0.3.23"
+windows = { version = "=0.62.2", features = [
+    "Win32_Foundation",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_Security",
+    "Win32_Security_Authorization",
+    "Win32_Storage_FileSystem",
+    "Win32_System_IO",
+    "Win32_System_Performance",
+    "Win32_System_Pipes",
+    "Win32_System_SystemServices",
+    "Win32_System_Kernel",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Controls_Dialogs",
+    "Win32_Graphics_Gdi",
+] }
+
+[profile.release]
+strip = "symbols"

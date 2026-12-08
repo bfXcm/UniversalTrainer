@@ -1,0 +1,18 @@
+# Rust build artifacts
+/target/
+/dist/
+
+# Temporary and audit dumps
+/.tmp-ce-audit/
+*.txt
+*.json
+
+# Agent & IDE artifacts
+/.agents/
+/.idea/
+/.vscode/
+
+# Logs and caches
+/cache/
+/logs/
+*.log

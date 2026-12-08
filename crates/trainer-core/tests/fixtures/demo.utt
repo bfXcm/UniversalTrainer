@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "min_app_version": "0.1.0",
+  "title": "HelperTarget 演示工程表",
+  "target_process_name": "helper-target.exe",
+  "target_executable_hash": null,
+  "target_architecture": "X64",
+  "target_engine": "NativeWin32",
+  "notes": "适用于自带测试宿主 helper-target.exe 的标准 .utt schema v1 示例工程表；因 ASLR 与无 PDB 符号，具体会话地址需通过扫描或动态指针绑定更新。",
+  "entries": [
+    {
+      "id": 1,
+      "description": "演示指针条目 (请按扫描结果更新)",
+      "target": {
+        "Dynamic": {
+          "module_name": "helper-target.exe",
+          "base_rva": 0,
+          "offsets": [
+            0
+          ]
+        }
+      },
+      "value_type": "Int32",
+      "codec": null,
+      "freeze_value": "999999",
+      "auto_freeze": false,
+      "preset_tag": "CurrencyOrAmmo",
+      "hotkey": {
+        "vkey": 97,
+        "ctrl": false,
+        "alt": false,
+        "shift": false
+      },
+      "hook_config": null
+    },
+    {
+      "id": 2,
+      "description": "移动速度倍率示例项 (请按差分雷达结果更新)",
+      "target": {
+        "Absolute": 5368713216
+      },
+      "value_type": "Float32",
+      "codec": null,
+      "freeze_value": "900.0",
+      "auto_freeze": false,
+      "preset_tag": "MovementSpeed",
+      "hotkey": {
+        "vkey": 98,
+        "ctrl": false,
+        "alt": false,
+        "shift": false
+      },
+      "hook_config": null
+    }
+  ]
+}
